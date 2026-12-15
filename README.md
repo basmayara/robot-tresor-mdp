@@ -28,11 +28,7 @@ On déplace le robot avec les boutons ← ↑ ↓ → dans Google Colab. À chaq
 - **Q13** : l'agent malin (droite puis bas), G ≈ 1,81 avec γ = 0,9.
 - **Le jeu** : on joue soi-même avec des boutons.
 
-## ▶️ Lancer le jeu
 
-1. Ouvre `TP_Robot_Tresor_Simple_Jeu.ipynb` dans [Google Colab](https://colab.research.google.com/github/basmayara/robot-tresor-mdp/blob/main/TP_Robot_Tresor_Simple_Jeu.ipynb).
-2. Fais **Exécution → Tout exécuter**.
-3. Joue avec les flèches dans la dernière cellule.
 
 ## 🛠️ Outils
 
